@@ -1,0 +1,25 @@
+[package]
+name = "proxy2-signal-decision-fabric"
+version = "0.1.0"
+edition = "2021"
+description = "Proxy 2 - Signal/Decision Fabric - XSUB/XPUB proxy for signal fan-out"
+
+[[bin]]
+name = "proxy2-signal-decision-fabric"
+path = "src/main.rs"
+
+[lib]
+name = "proxy2_signal_decision_fabric"
+path = "src/lib.rs"
+
+[dependencies]
+zmq = "0.10"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+rmp-serde = "1.1"
+
+[dev-dependencies]
+zmq = "0.10"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+rmp-serde = "1.1"
